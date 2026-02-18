@@ -5,6 +5,6 @@
 
 #include "../src/hello.hpp"
 
-TEST_CASE( "it returns Hello World" ) {
+TEST_CASE( "I wrote another function" ) {
     REQUIRE( hello() == "Hello World!" );
 }
